@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <p class="title">Expense Tracker Pro</p>
+        <img class="profilephoto" src="images/kalu.jpg">
+        <button class="searchbutton">
+            <img class="searchphoto" src="images/search.jpg">
+        </button>
+    </div>
+
+    <div class="datediv">
+        <p class="month">Month/2024</p>
+        <p class="greet">Greetings, your month</p>
+        <p class="dashboard">Dashboard Summary</p>
+    </div>
+
+    <div class="expensediv">
+
+        <div class="totaldiv">
+            <p>Total Spent</p>
+            <p class="total">$------</p>
+        </div>
+
+        <div class="totaltransactions">
+            <p>Total Transaction</p>
+            <p class="numberoftransactions">--- monthly</p>
+        </div>
+
+        <div class="highest" style="width:465px;">
+            <p>Highest Expense</p>
+
+            <p class="high">$-----</p>
+        </div>
+
+    </div>
+
+    <div class="infodiv">
+
+        <div class="addexpense">
+
+            <p>Add new Expense</p>
+
+            <p>Expense Name</p>
+            <input type="text" class="expensename" placeholder="Enter expense name">
+
+            <p>Amount</p>
+            <input class="amount" type="number" placeholder="Enter amount">
+
+            <p>Category</p>
+
+            <select class="category">
+                <option>Food and Drinks</option>
+                <option>Utilities</option>
+                <option>Transport</option>
+                <option>Entertainment</option>
+            </select>
+
+            <button class="addbtn">Add Expense</button>
+
+
+        </div>
+
+        <div class="transactionbox">
+
+            <div class="recentheader">
+                <p>Recent Transaction</p>
+
+                <div class="searchfilter">
+                    <input type="text" placeholder="Search Transactions..." class="filtere">
+
+                    <select class="category1">
+
+                        <option>Food and Drinks</option>
+                        <option>Utilities</option>
+                        <option>Transport</option>
+                        <option>Entertainment</option>
+                    </select>
+                </div>
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <td>Date</td>
+                        <td>Expense</td>
+                        <td>Category</td>
+                        <td>Amount</td>
+                        <td>Action</td>
+                    </tr>
+                </thead>
+
+                <tbody class="tablebody">
+
+                    <tr>
+                        <td>20 Oct 2023</td>
+                        <td>Grocery</td>
+                        <td>Food & Drinks</td>
+                        <td>$185.20</td>
+                        <td><button class="removebtn">🗑️</button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+    <div class="charts-section">
+        <h2>Expense Analytics</h2>
+
+        <div class="chart-container">
+            <canvas id="expenseChart"></canvas>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
